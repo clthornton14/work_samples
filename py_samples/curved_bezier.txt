@@ -1,0 +1,12 @@
+You can recreate this figure using Python's Matplotlib library. The key is to combine several graphical elements:
+1. Curved Bézier paths for the six arcs.
+2. Blue-to-purple color gradients along each arc.
+3. Dotted curved extension lines.
+4. Percentage labels and descriptive text.
+5. Custom positioning to reproduce the infographic layout.
+I would use matplotlib, numpy, and LineCollection rather than trying to build the entire figure with a standard chart type.
+
+
+****Source: Claude Haiku 5.5 12/29/2026
+
+Original inspo from the IBM ebook pg 18 >>>https://www.ibm.com/downloads/documents/us-en/10a99803ca2fdb92
